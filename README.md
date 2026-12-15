@@ -1,6 +1,6 @@
 ## JM
 
-I'm a web engineer working mainly with TypeScript, React and Vue.js, using AI coding tools to build products.
+I'm a web engineer, using AI coding tools to build products.
 I like to be involved from deciding what to build, through design and release, to improving it afterwards.
 
 ### Personal projects
